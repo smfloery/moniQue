@@ -73,7 +73,7 @@
         "title": "Minimum volume [m³]",
         "type": "number",
         "minimum": 0,
-        "maximum": 800000,
+        "maximum": 200000,
         "step": 1000,
         "format": "range"
       },
@@ -82,7 +82,7 @@
         "title": "Minimum area [m²]",
         "type": "number",
         "minimum": 0,
-        "maximum": 100000,
+        "maximum": 20000,
         "step": 10,
         "format": "range"
       },
